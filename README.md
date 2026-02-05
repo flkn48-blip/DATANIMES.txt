@@ -1,11 +1,11 @@
 Présentation du projet :                                     
 L’objectif de ce projet est d’exploiter un fichier CSV brut (animes.csv) pour en extraire des informations pertinentes. Le travail couvre l’ensemble du pipeline data : nettoyage des données, analyse exploratoire, visualisations et mise en place d’un modèle de classification permettant de prédire le succès d’un animé.
 
-Technologies utilisées
-•	Python
-•	Pandas : manipulation et nettoyage des données
-•	Matplotlib & Seaborn : visualisations graphiques
-•	Scikit-learn : modélisation et classification (Random Forest)
+Technologies utilisées                                       
+•	Python                                                      
+•	Pandas : manipulation et nettoyage des données                                  
+•	Matplotlib & Seaborn : visualisations graphiques                                                         
+•	Scikit-learn : modélisation et classification (Random Forest)                                                        
 •	WordCloud : génération de nuages de mots à partir des genres
 
 Fonctionnalités du projet
